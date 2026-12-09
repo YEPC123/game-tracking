@@ -9,7 +9,7 @@ CSV_PATH = "ccu_log.csv"
 UPDATES_PATH = "updates.json"
 OUT_PATH = "ccu_report.png"
 BASELINE = "Kizuna"      # the game you are comparing against the others
-MIN_SAMPLES_PER_DAY = 20  # drop partial days from daily averages
+MIN_SAMPLES_PER_DAY = 60  # drop partial days from daily averages
 
 df = pd.read_csv(CSV_PATH)
 df["timestamp_utc"] = pd.to_datetime(df["timestamp_utc"], utc=True)
